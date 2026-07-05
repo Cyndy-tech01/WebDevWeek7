@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 1</title>
+    <style>
+        /* Example CSS: body { background-color: white; } */
+    </style>
+</head>
+<body>
+
+    <h1 id="title">Hello Cyndy</h1>
+    <p                                             
+    class="intro">Welcome!</p>
+    <p>Second paragraph.</p>
+     
+    <button id="myBtn">Click me</button>
+
+    <script>
+       // A. Select elements from the DOM
+const title = document.getElementById("title"); 
+const btn = document.getElementById("myBtn")
+const allParas = document.querySelectorAll("p"); 
+       // B. Log to console to verify the elements were captured correctly
+        console.log(title);
+        console.log(btn);
+        console.log(allParas);
+        // C. Change heading text immediately when the page loads
+        title.textContent = "New Heading";
+
+        // D. Add event listener to button for dynamic interactions 
+        btn.addEventListener('click', () => { 
+            //Create a new element dynamically 
+            const newPara = document.createElement("p");
+             // Create element
+            newPara.textContent = "I was added by JavaScript!";
+            //Add the new paragraph to the body of the document
+            document.body.appendChild(newPara); 
+            // Add to pages
+        });
+    </script>
+
+</body> 

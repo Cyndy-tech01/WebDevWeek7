@@ -1,0 +1,27 @@
+ git<div id="parent">
+  Parent Div
+  <div id="child">
+    Child Div
+    <button id="btn">Click me</button>
+  </div>
+</div>
+
+<script>
+  const parent = document.getElementById("parent");
+  const child = document.getElementById("child");
+  const btn = document.getElementById("btn");
+
+  // Your logic here
+  parent.addEventListener("click", () => {
+    console.log("Parent clicked!");
+  });
+
+  child.addEventListener("click", () => {
+    console.log("Child clicked!");
+  });
+
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation(); // This stops the event from bubbling up
+    console.log("Button clicked! Propagation stopped.");
+  });
+</script>
